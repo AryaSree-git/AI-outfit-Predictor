@@ -1,0 +1,44 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+models/
+weights/
+checkpoints/
+
+# Data folders
+data/
+datasets/
+
+# Generated outputs
+outputs/
+generated/
+results/
+
+# Logs
+*.log
+logs/
+
+# Secrets
+.env
+secrets.py
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
